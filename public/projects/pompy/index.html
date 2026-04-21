@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+
+    <head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script><title>Pompy &ndash; pseudozoid</title>
+<meta name="description" content="I live in the terminal and occassionaly make cool stuff.">
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta charset="UTF-8"/>
+
+
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/academicons/1.9.4/css/academicons.min.css" integrity="sha512-IW0nhlW5MgNydsXJO40En2EoCkTTjZhI3yuODrZIc8cQ4h1XcF53PsqDHa09NqnkXuIe0Oiyyj171BqZFwISBw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+
+<link rel="stylesheet" href="http://localhost:1313/css/palettes/gruvbox-dark.css">
+<link rel="stylesheet" href="http://localhost:1313/css/risotto.css">
+<link rel="stylesheet" href="http://localhost:1313/css/custom.css">
+
+
+
+
+
+
+
+
+
+
+</head>
+
+    <body>
+        <div class="page">
+
+            <header class="page__header"><nav class="page__nav main-nav">
+    <ul>
+      <li class="nomarker"><h1 class="page__logo"><a href="http://localhost:1313/" class="page__logo-inner">pseudozoid</a></h1></li>
+    
+    
+    <li class="main-nav__item"><a class="nav-main-item" href="http://localhost:1313/blog/" title="Blog">Blog</a></li>
+    
+    <li class="main-nav__item"><a class="nav-main-item active" href="http://localhost:1313/projects/" title="Projects">Projects</a></li>
+    
+    </ul>
+</nav>
+
+</header>
+
+            <section class="page__body">
+    <header class="content__header">
+        <h1>Pompy</h1>
+    </header>
+    <div class="content__body">
+        <h2 id="how-it-came-about">How it came about</h2>
+<p>I spend most of my time with my computer inside the terminal. Due to this, I am always on the search for applications that can do tasks within the terminal itself and without me having to open up some bloated frontend or GUI.</p>
+<p>At the same time, I’ve had this somewhat persistent habit of trying to optimize how I work—tweaking my setup, refining workflows, and experimenting with different ways to stay focused.</p>
+<p>One thing I kept coming back to was the Pomodoro technique.</p>
+<p>I’d try it for a while, drop it, come back to it again. Not because it didn’t work, but because the tools I used around it never really fit into my workflow.</p>
+<p>Every time I tried using Pomodoro timers before:</p>
+<ul>
+<li>I had to switch out of the terminal</li>
+<li>Open a browser or app</li>
+<li>Interrupt whatever I was doing before</li>
+</ul>
+<p>It seems like a minor inconvenience and like I&rsquo;m complaining about nothing but for someone with a severe case of digital OCD like myself these things add up.</p>
+<p>I wanted something that would start instatly, feel minimal and lightweight and live where I already work.</p>
+<p>At it&rsquo;s core, Pompy is very simple, and does some very basic things:</p>
+<ul>
+<li>Configurable work sessions</li>
+<li>Automatic short and long breaks</li>
+<li>Multi-cycle support (with long breaks at intervals)</li>
+<li>Clear tracking of work and break phases</li>
+</ul>
+<p>But what I like about it is the novelty of it, of just installing it, running it and doing whatever you were doing before, and getting rid of it when you don&rsquo;t need it anymore.</p>
+<h2 id="making-it-real">Making it real</h2>
+<p>For the longest time, Pompy was just a script sitting somewhere in my system. Something I’d run occasionally, tweak a bit, forget about, and come back to later.It worked—but it didn’t feel like a real project. At some point, I decided to take it a bit more seriously and actually ship it properly.</p>
+<p>That meant:</p>
+<ul>
+<li>Packaging it cleanly</li>
+<li>Publishing it to PyPI</li>
+<li>Putting it up on GitHub</li>
+<li>Making sure someone else could install and use it without needing any context</li>
+</ul>
+<p>That process ended up being more interesting than I expected.</p>
+<p>There&rsquo;s a noticeable shift that happens when something goes from &ldquo;a script I use&rdquo; to &ldquo;a tool someone else can install&rdquo;. You start thinking differently. Things that didn&rsquo;t matter before suddenly do:</p>
+<ul>
+<li>Does it install properly on a clean system?</li>
+<li>Does the CLI feel intuitive?</li>
+<li>What happens if something breaks?</li>
+</ul>
+<p>I had to clean up a lot of small things, like fixing packaging issues, dealing with naming conflicts (which is how it ended up published as <code>pompy-timer</code>, because <code>pompy</code> was already taken in PyPI) and setting up a  proper release workflow. It forced me to move beyond &ldquo;It works on my machine.&rdquo;</p>
+<p>I also delved into things I had never done before, like setting up automated tests, github workflows and CI checks. This was my first time setting up something like this end-to-end, and it gave me a better understanding of how projects are actually maintained and shipped.</p>
+<h2 id="final-thoughts">Final thoughts</h2>
+<p>Pompy started as a small attempt to fix a tiny annoyance in my workflow, but turning it into something installable and shareable made it much more than that.
+It’s still a simple tool, but now it’s a real one.</p>
+<p>Check it out on <a href="https://github.com/Pseudozoid/pompy">github</a>.
+<br>or try it out on your system with <code>pipx install pompy-timer</code>.</p>
+
+    </div>
+    <footer class="content__footer"></footer>
+
+            </section>
+
+            <section class="page__aside">
+                <div class="aside__about">
+<div class="aside__about">
+    <span class="about__logo" role="img">💻</span>&nbsp;
+    
+<h1 class="about__title">pseudozoid&#39;s blog</h1>
+<p class="about__description">I live in the terminal and occassionaly make cool stuff.</p>
+</div>
+
+
+<ul class="aside__social-links">
+    
+    <li>
+        <a href="https://github.com/Pseudozoid" rel="me" aria-label="GitHub" title="GitHub"><i class="fa-brands fa-github" aria-hidden="true"></i></a>&nbsp;
+    </li>
+    
+    <li>
+        <a href="mailto:sarathmadhavr@gmail.com" rel="me" aria-label="Email" title="Email"><i class="fa-solid fa-envelope" aria-hidden="true"></i></a>&nbsp;
+    </li>
+    
+    <li>
+        <a href="https://www.linkedin.com/in/sarath-madhav-11241927b/" rel="me" aria-label="LinkedIn" title="LinkedIn"><i class="fa-brands fa-linkedin" aria-hidden="true"></i></a>&nbsp;
+    </li>
+    
+</ul>
+</div>
+                <hr>
+                <div class="aside__content">
+    
+    
+        <p>
+            
+            2026-04-21
+        </p>
+    
+
+    
+
+                </div>
+            </section>
+
+            <footer class="page__footer"><p>
+    
+    
+    
+    
+    
+    
+      
+    
+      
+    
+    
+    
+      
+      
+          
+            
+            
+                <br/><span class="active">$ echo $LANG<br/><b></b></span><br/>
+
+            
+          
+      
+    
+</p>
+<br /><br />
+<p class="copyright">© Sarath Madhav</p>
+<p class="advertisement">Powered by <a href="https://gohugo.io/">hugo</a> and <a href="https://github.com/joeroe/risotto">risotto</a>.</p>
+</footer>
+
+        </div>
+    </body>
+
+</html>
